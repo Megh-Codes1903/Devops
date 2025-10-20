@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-20T21:21:55 IST" name="Suite" finished-at="2025-10-20T21:22:39 IST" duration-ms="43277">
+    <groups>
+    </groups>
+    <test started-at="2025-10-20T21:21:55 IST" name="edgeTest" finished-at="2025-10-20T21:22:23 IST" duration-ms="28205">
+      <class name="devops.Devops_Assignment">
+        <test-method signature="crossBrowserTesting(java.lang.String)[pri:0, instance:devops.Devops_Assignment@bcec361]" started-at="2025-10-20T21:21:55 IST" name="crossBrowserTesting" finished-at="2025-10-20T21:22:23 IST" duration-ms="28108" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- crossBrowserTesting -->
+      </class> <!-- devops.Devops_Assignment -->
+    </test> <!-- edgeTest -->
+    <test started-at="2025-10-20T21:21:55 IST" name="chromeTest" finished-at="2025-10-20T21:22:26 IST" duration-ms="31111">
+      <class name="devops.Devops_Assignment">
+        <test-method signature="crossBrowserTesting(java.lang.String)[pri:0, instance:devops.Devops_Assignment@4b2bac3f]" started-at="2025-10-20T21:21:55 IST" name="crossBrowserTesting" finished-at="2025-10-20T21:22:26 IST" duration-ms="31044" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- crossBrowserTesting -->
+      </class> <!-- devops.Devops_Assignment -->
+    </test> <!-- chromeTest -->
+    <test started-at="2025-10-20T21:21:55 IST" name="firefoxTest" finished-at="2025-10-20T21:22:39 IST" duration-ms="43277">
+      <class name="devops.Devops_Assignment">
+        <test-method signature="crossBrowserTesting(java.lang.String)[pri:0, instance:devops.Devops_Assignment@76505305]" started-at="2025-10-20T21:21:55 IST" name="crossBrowserTesting" finished-at="2025-10-20T21:22:38 IST" duration-ms="43210" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- crossBrowserTesting -->
+      </class> <!-- devops.Devops_Assignment -->
+    </test> <!-- firefoxTest -->
+  </suite> <!-- Suite -->
+</testng-results>
